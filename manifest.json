@@ -1,0 +1,45 @@
+{
+  "name": "NAGI X",
+  "short_name": "NAGI X",
+  "description": "شبكة اجتماعية جزائرية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#e63030",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=NX&background=e63030&color=fff&size=192&bold=true&rounded=false",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=NX&background=e63030&color=fff&size=512&bold=true&rounded=false",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["social", "entertainment"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "الرئيسية",
+      "url": "/?page=home",
+      "description": "صفحة الرئيسية"
+    },
+    {
+      "name": "الريلز",
+      "url": "/?page=reels",
+      "description": "مشاهدة الريلز"
+    },
+    {
+      "name": "الرسائل",
+      "url": "/?page=messages",
+      "description": "الرسائل الخاصة"
+    }
+  ]
+}
